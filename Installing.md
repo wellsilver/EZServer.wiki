@@ -1,0 +1,1 @@
+You install the .exe from [here](github.com/wellsilver/EZServer/releases) then it should automaticly delete any previous versions and install
